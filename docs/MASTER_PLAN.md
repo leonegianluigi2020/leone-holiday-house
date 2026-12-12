@@ -18,7 +18,7 @@ Il codice Worker, DNS, hosting effettivo, account e configurazione del modulo co
 | ID | Decisione | Stato |
 | --- | --- | --- |
 | D01 | Dominio esistente e brand Villa Leone; capienza commerciale prevista 6, da verificare rispetto a quella autorizzata | concordato |
-| D02 | Gmail dedicato gratuito; email di dominio con routing gratuito se compatibile con DNS, invio autenticato separato | concordato come obiettivo, configurazione da verificare |
+| D02 | Gmail dedicato gratuito; un unico indirizzo pubblico professionale con routing gratuito se compatibile con DNS, invio autenticato separato | concordato come obiettivo, configurazione da verificare |
 | D03 | Mantenere Cloudflare Worker e calendario esistenti sino a verifica e collaudo | concordato |
 | D04 | Evolvere a importazione diretta dei due feed iCal Airbnb e Booking; unire intervalli occupati | concordato |
 | D05 | Esportare solo i blocchi/prenotazioni private dal gestionale, con feed riservato da importare nei portali se supportato | obiettivo da verificare |
@@ -34,10 +34,10 @@ Il codice Worker, DNS, hosting effettivo, account e configurazione del modulo co
 - [ ] Impostare passkey/2FA, recupero e deleghe individuali.
 - [x] Verificare connessione Gmail dedicata tramite lettura del profilo.
 - [x] Creare e verificare 10 etichette Gmail con colori: Prenotazioni dirette, Airbnb, Booking.com, Richieste preventivi, Comunicazioni ospiti, Pagamenti, Amministrazione, Fornitori e manutenzione, Marketing, Infrastruttura e sicurezza.
-- [ ] Configurare e collaudare filtri automatici Gmail dopo verifica dei mittenti e degli alias; non archiviare automaticamente le richieste.
+- [ ] Configurare e collaudare filtri automatici Gmail dopo verifica dei mittenti e dell'unico indirizzo pubblico; non archiviare automaticamente le richieste.
 - [ ] Inventariare proprietà e accessi: registrar, DNS, hosting, Cloudflare Worker, GitHub, Formspree, Airbnb, Booking, Google Business, Search Console, analytics, social e WhatsApp Business; conservare inventario sensibile fuori da GitHub.
 - [ ] Backup della produzione, tag/release e verifica di ripristino; verificare configurazione dei deploy di anteprima.
-- [ ] Verificare DNS MX esistenti prima di qualsiasi modifica; configurare routing email di dominio verso Gmail; test di ricezione e invio autenticato, SPF/DKIM/DMARC compatibili, mantenere la vecchia casella durante transizione. Alias desiderati: info, booking, concierge, administration, management, notifications. Non serve creare sei mailbox. Routing non equivale a SMTP: valutare invio via provider free verificato, con Reply-To appropriato.
+- [ ] Verificare DNS MX esistenti prima di qualsiasi modifica; configurare routing email di dominio verso Gmail; test di ricezione e invio autenticato, SPF/DKIM/DMARC compatibili, mantenere la vecchia casella durante transizione. Un unico indirizzo pubblico professionale proposto: info@leoneholidayhouse.com, con inoltro verso l'unica casella Gmail operativa. Escludere gli altri alias; usare le etichette Gmail per separare i flussi. Accesso operatore tramite delega individuale ove disponibile, senza condividere credenziali. Routing non equivale a SMTP: valutare invio via provider free verificato, con Reply-To appropriato.
 - [ ] Organizzare Drive, calendario operativo, Google Business Profile e Search Console; accessi individuali senza password condivise.
 Criterio di uscita: proprietà/accessi documentati in area privata, posta verificata in entrambe le direzioni, backup ripristinabile, nessuna interruzione del sito e nessun nuovo abbonamento.
 
@@ -92,3 +92,5 @@ Prima di ogni fase: definire scope, costi e criteri di verifica. Dopo ogni modif
 - 2026-12-12: collegamento Gmail dedicato verificato tramite profilo dell'account; configurazione di sicurezza ancora da confermare.
 
 - 2026-12-12: create e verificate 10 etichette Gmail e relativi colori. Filtri automatici e sicurezza account ancora da configurare.
+
+- 2026-12-12: il proprietario richiede un solo indirizzo email pubblico e una sola casella operativa, per semplificare l'esperienza ospiti e il lavoro dell'operatore. Proposto info@leoneholidayhouse.com; gli altri alias sono esclusi. Attivazione e invio autenticato da verificare prima della pubblicazione.
