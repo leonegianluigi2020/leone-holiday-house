@@ -33,6 +33,8 @@ Il codice Worker, DNS, hosting effettivo, account e configurazione del modulo co
 - [x] Creare account Google dedicato (Gmail gratuito; creazione confermata dal proprietario).
 - [ ] Impostare passkey/2FA, recupero e deleghe individuali.
 - [x] Verificare connessione Gmail dedicata tramite lettura del profilo.
+- [x] Creare e verificare 10 etichette Gmail con colori: Prenotazioni dirette, Airbnb, Booking.com, Richieste preventivi, Comunicazioni ospiti, Pagamenti, Amministrazione, Fornitori e manutenzione, Marketing, Infrastruttura e sicurezza.
+- [ ] Configurare e collaudare filtri automatici Gmail dopo verifica dei mittenti e degli alias; non archiviare automaticamente le richieste.
 - [ ] Inventariare proprietà e accessi: registrar, DNS, hosting, Cloudflare Worker, GitHub, Formspree, Airbnb, Booking, Google Business, Search Console, analytics, social e WhatsApp Business; conservare inventario sensibile fuori da GitHub.
 - [ ] Backup della produzione, tag/release e verifica di ripristino; verificare configurazione dei deploy di anteprima.
 - [ ] Verificare DNS MX esistenti prima di qualsiasi modifica; configurare routing email di dominio verso Gmail; test di ricezione e invio autenticato, SPF/DKIM/DMARC compatibili, mantenere la vecchia casella durante transizione. Alias desiderati: info, booking, concierge, administration, management, notifications. Non serve creare sei mailbox. Routing non equivale a SMTP: valutare invio via provider free verificato, con Reply-To appropriato.
@@ -88,3 +90,5 @@ Prima di ogni fase: definire scope, costi e criteri di verifica. Dopo ogni modif
 - 2026-12-12: creazione Gmail dedicato confermata dal proprietario. Sicurezza e collegamento del nuovo account ancora da verificare; indirizzo operativo non pubblicato nel repository.
 
 - 2026-12-12: collegamento Gmail dedicato verificato tramite profilo dell'account; configurazione di sicurezza ancora da confermare.
+
+- 2026-12-12: create e verificate 10 etichette Gmail e relativi colori. Filtri automatici e sicurezza account ancora da configurare.
