@@ -18,13 +18,13 @@ Il codice Worker, DNS, hosting effettivo, account e configurazione del modulo co
 | ID | Decisione | Stato |
 | --- | --- | --- |
 | D01 | Dominio esistente e brand Villa Leone; capienza commerciale prevista 6, da verificare rispetto a quella autorizzata | concordato |
-| D02 | Gmail dedicato gratuito; un unico indirizzo pubblico professionale con routing gratuito se compatibile con DNS, invio autenticato separato | concordato come obiettivo, configurazione da verificare |
+| D02 | Gmail dedicato gratuito come unico indirizzo pubblico e unica casella operativa; dominio email personalizzato facoltativo e rinviato | decisione aggiornata |
 | D03 | Mantenere Cloudflare Worker e calendario esistenti sino a verifica e collaudo | concordato |
 | D04 | Evolvere a importazione diretta dei due feed iCal Airbnb e Booking; unire intervalli occupati | concordato |
 | D05 | Esportare solo i blocchi/prenotazioni private dal gestionale, con feed riservato da importare nei portali se supportato | obiettivo da verificare |
 | D06 | Nessuna prenotazione istantanea garantita via iCal; conferma manuale e verifica portali prima di impegnare date | requisito di sicurezza operativa |
 | D07 | GitHub, TypeScript, Astro, Cloudflare Pages/Workers/D1, eventualmente R2; valutare quote e alternative prima dell'adozione | proposta tecnica |
-| D08 | Email transazionali con servizio free o SMTP autorizzato; AI free con fallback FAQ; nessun addebito automatico | proposta tecnica |
+| D08 | Email transazionali tramite Gmail API con autorizzazione appropriata o altro servizio gratuito compatibile con il mittente pubblico, entro quote; AI free con fallback FAQ; nessun addebito automatico | proposta tecnica |
 
 ## Fase 1 — Digital Foundation
 - [x] Audit preliminare repository e definizione strategia.
@@ -37,7 +37,7 @@ Il codice Worker, DNS, hosting effettivo, account e configurazione del modulo co
 - [ ] Configurare e collaudare filtri automatici Gmail dopo verifica dei mittenti e dell'unico indirizzo pubblico; non archiviare automaticamente le richieste.
 - [ ] Inventariare proprietà e accessi: registrar, DNS, hosting, Cloudflare Worker, GitHub, Formspree, Airbnb, Booking, Google Business, Search Console, analytics, social e WhatsApp Business; conservare inventario sensibile fuori da GitHub.
 - [ ] Backup della produzione, tag/release e verifica di ripristino; verificare configurazione dei deploy di anteprima.
-- [ ] Verificare DNS MX esistenti prima di qualsiasi modifica; configurare routing email di dominio verso Gmail; test di ricezione e invio autenticato, SPF/DKIM/DMARC compatibili, mantenere la vecchia casella durante transizione. Un unico indirizzo pubblico professionale proposto: info@leoneholidayhouse.com, con inoltro verso l'unica casella Gmail operativa. Escludere gli altri alias; usare le etichette Gmail per separare i flussi. Accesso operatore tramite delega individuale ove disponibile, senza condividere credenziali. Routing non equivale a SMTP: valutare invio via provider free verificato, con Reply-To appropriato.
+- [ ] Verificare ricezione e invio dalla casella Gmail dedicata, configurare firma professionale e delega individuale per operatore ove disponibile, senza condividere credenziali; mantenere vecchio recapito durante transizione. Usare Gmail come unico indirizzo pubblico. Aggiornare sito e servizi al rilascio concordato. Nessuna modifica MX o routing email necessaria; eventuale indirizzo con dominio personalizzato rimane opzionale, fuori dallo scope attuale.
 - [ ] Organizzare Drive, calendario operativo, Google Business Profile e Search Console; accessi individuali senza password condivise.
 Criterio di uscita: proprietà/accessi documentati in area privata, posta verificata in entrambe le direzioni, backup ripristinabile, nessuna interruzione del sito e nessun nuovo abbonamento.
 
@@ -94,3 +94,5 @@ Prima di ogni fase: definire scope, costi e criteri di verifica. Dopo ogni modif
 - 2026-12-12: create e verificate 10 etichette Gmail e relativi colori. Filtri automatici e sicurezza account ancora da configurare.
 
 - 2026-12-12: il proprietario richiede un solo indirizzo email pubblico e una sola casella operativa, per semplificare l'esperienza ospiti e il lavoro dell'operatore. Proposto info@leoneholidayhouse.com; gli altri alias sono esclusi. Attivazione e invio autenticato da verificare prima della pubblicazione.
+
+- 2026-12-12: accettato Gmail dedicato come unico indirizzo pubblico e operativo; il dominio personalizzato per la posta viene rinviato, senza modifiche DNS/MX. Restano da verificare firma, delega, sicurezza, invio/ricezione e integrazione applicativa.
