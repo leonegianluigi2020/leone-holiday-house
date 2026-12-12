@@ -30,7 +30,8 @@ Il codice Worker, DNS, hosting effettivo, account e configurazione del modulo co
 - [x] Audit preliminare repository e definizione strategia.
 - [x] Definizione flusso calendario e vincoli di costo.
 - [x] Branch di sviluppo separato da main e master plan.
-- [ ] Creare account Google dedicato (Gmail gratuito; nome da verificare), impostare passkey/2FA, recupero e deleghe individuali.
+- [x] Creare account Google dedicato (Gmail gratuito; creazione confermata dal proprietario).
+- [ ] Impostare passkey/2FA, recupero e deleghe individuali; verificare connessione Gmail dedicata.
 - [ ] Inventariare proprietà e accessi: registrar, DNS, hosting, Cloudflare Worker, GitHub, Formspree, Airbnb, Booking, Google Business, Search Console, analytics, social e WhatsApp Business; conservare inventario sensibile fuori da GitHub.
 - [ ] Backup della produzione, tag/release e verifica di ripristino; verificare configurazione dei deploy di anteprima.
 - [ ] Verificare DNS MX esistenti prima di qualsiasi modifica; configurare routing email di dominio verso Gmail; test di ricezione e invio autenticato, SPF/DKIM/DMARC compatibili, mantenere la vecchia casella durante transizione. Alias desiderati: info, booking, concierge, administration, management, notifications. Non serve creare sei mailbox. Routing non equivale a SMTP: valutare invio via provider free verificato, con Reply-To appropriato.
@@ -82,3 +83,5 @@ Prima di ogni fase: definire scope, costi e criteri di verifica. Dopo ogni modif
 
 ## Registro
 - 2026-12-12: audit preliminare, vincolo zero nuovi abbonamenti, mantenimento produzione, scelta import diretto Airbnb + Booking ed esportazione dei soli blocchi privati come evoluzione. Avvio fase Digital Foundation.
+
+- 2026-12-12: creazione Gmail dedicato confermata dal proprietario. Sicurezza e collegamento del nuovo account ancora da verificare; indirizzo operativo non pubblicato nel repository.
